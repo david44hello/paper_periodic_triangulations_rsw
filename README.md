@@ -1,0 +1,24 @@
+# Bollobás–Riordan's (2010) Crossing Conjecture Holds Without Symmetry for Site Percolation on All Periodic Planar Triangulations
+
+**Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
+**Version:** `v1` (2026-12-25)  
+**Permanent record:** https://mathpreprints.org/TWDHJ.LXRFG  
+**Preprint (Zenodo, v1):** https://doi.org/10.5281/zenodo.25639801  
+**All versions (Zenodo):** https://doi.org/10.5281/zenodo.25639800
+
+## Abstract
+
+We establish uniform all-scales Euclidean Russo–Seymour–Welsh (RSW) box-crossing bounds in every orientation and aspect ratio for critical (p = 1/2) independent site percolation on arbitrary periodic planar triangulations T = (V, E, F) embedded with straight edges in ℂ, with no rotational or reflection symmetry assumed. This resolves Bollobás–Riordan's Conjecture 8.2 (2010) for all periodic planar triangulations. Our proof combines the large-rectangles theorem of Bollobás–Riordan with an exact finite-sphere circuit-component orthogonality identity and Bessel energy bound (yielding a uniform bound on the rectangle aspect ratio via the Sandwich Lemma and Green's theorem) followed by perpendicular-bridged staircase gluing. From all-scales Euclidean RSW we deduce infinite-volume orthogonality, the closed-sum energy tail θ(M) → 0, and the full suite of symmetry-free universal arm estimates: one-arm polynomial decay α₁(r, R) ≤ C(r/R)^c₁, the universal polychromatic five-arm exponent α₅(r, R) ≍ (r/R)², universal rotated half-plane two- and three-arm upper bounds α₂,BW(r, R) ≤ C(r/R) and α₃,BWB(r, R), α₃,WBW(r, R) ≤ C(r/R)² uniformly in the orientation φ ∈ [0, 2π), the strict multiscale alternating four-arm bound α₄(r, R) ≤ C(r/R)^(1+c₄), bulk and half-plane arm separation and quasi-multiplicativity, as well as the local planar near-return, mixed-color four-arm, and two-site gate lemmas required for scaling-limit analysis. All proofs are completely self-contained on published references.
+
+## Contents
+
+- `paper/rsw_periodic_triangulations.pdf`: the paper (v1, 35 pages).
+- `paper/rsw_periodic_triangulations.tex`: its LaTeX source.
+- `SHA256SUMS`: checksums of the files.
+
+## License
+
+- The paper (`paper/`): Copyright (C) Dave Goel 2026–now. All rights reserved.
+
+<!-- TIMESTAMP_PROOFS_START -->
+<!-- TIMESTAMP_PROOFS_END -->
