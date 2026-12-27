@@ -1,0 +1,2 @@
+paper_claim	paper_section	lean_declaration	scope_class	scope_notes	comparator
+Theorem 1.1	Section 1	PercolationRSW.theorem_1_1_with_corridors	PROVED GIVEN ColouringLR, ColouringCorrespondence and ReimerInequality at halfParam	Both parts at probability one half under strict outer endpoint order and common indexing of increasing landing intervals. ColouringCorrespondence includes the site-distance bound. The conclusion includes BufferedSeparation and SeparateExtensions. The guide specifies angular order, landing intervals and all hypotheses.	yes

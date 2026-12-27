@@ -1,0 +1,14 @@
+lean/PercolationRSW/Menger.lean
+
+Copyright (c) 2026 The PaperLib contributors. All rights reserved.
+
+The proof comes from PaperLib.GraphMinor.Menger. This adaptation uses
+the PercolationRSW.Menger namespace and retains the Apache License 2.0.
+The license text is in third_party/LICENSE-APACHE.
+
+The source is PaperLib/Combinatorics/GraphMinor/RobertsonSeymour/Menger/SimpleGraph.lean
+and the path definitions in PaperLib/Combinatorics/GraphMinor/RobertsonSeymour/Hypergraph/Basic.lean.
+https://github.com/google-deepmind/formal-papers/tree/da9b15ab8c9721efc19d9b9763e6ece65ddc7db7/PaperLib/Combinatorics/GraphMinor/RobertsonSeymour
+
+The adaptation uses direct Mathlib imports, includes the path definitions
+locally and changes the namespace.
