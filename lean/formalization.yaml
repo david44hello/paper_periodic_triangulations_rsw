@@ -1,0 +1,183 @@
+version: v0.4
+project:
+  name: >-
+    Uniform crossings and arm bounds for critical site percolation on periodic planar
+    triangulations given the Bollobás–Riordan large-rectangles property, local cell
+    data and Reimer's inequality
+  description: >-
+    Theorem 1.1 concerns independent site percolation at probability one half on a periodic
+    planar triangulation T. It requires no rotational or reflection symmetry. The Lean theorem
+    assumes the large-rectangles property of Bollobás and Riordan for continuous black paths
+    in an auxiliary colouring, local cell conditions including a uniform site-distance bound for that same colouring, and Reimer's
+    inequality for events depending on finitely many sites. The large-rectangles property
+    allows the aspect ratio and orientation to depend on the area. Lean transfers the
+    bounds to vertex crossings and proves that for each fixed positive aspect ratio
+    the crossing probabilities for both colours stay away from zero and one,
+    uniformly in position and orientation at all sufficiently large scales. The arm
+    estimates concern one arm, four alternating arms and five arms in the plane, and
+    two or three alternating arms in rotated half-planes. For every nonempty colour
+    sequence the theorem gives separation in prescribed landing arcs, extension at
+    either end and quasi-multiplicativity in both domains. The order uses strict last-vertex angles. The two lists of landing intervals increase in one chart with the same arm indexing.
+  authors: [Dave Goel]
+  license: CC-BY-NC-SA-4.0
+  responsible_maintainers: [Dave Goel]
+classification:
+  arxiv: [math.PR]
+  msc2020: [60K35, 82B43, 05C10]
+sources:
+- title: "Bollobás–Riordan's (2010) Crossing Conjecture Holds Without Symmetry for Site Percolation on All Periodic Planar Triangulations"
+  authors: [Dave Goel]
+  id: "10.5281/zenodo.25639800"
+  type: paper
+  location: https://doi.org/10.5281/zenodo.25639801
+  relationship: formalizes
+  note: >-
+    Theorem 1.1 of version 1, December 25, 2026, DOI 10.5281/zenodo.25639801.
+    The source text is at https://github.com/david44hello/paper_periodic_triangulations_rsw/blob/v1/paper/rsw_periodic_triangulations.tex
+- title: "Percolation on self-dual polygon configurations"
+  authors: [Béla Bollobás, Oliver Riordan]
+  id: "10.1007/978-3-642-14444-8_3"
+  type: paper
+  location: https://doi.org/10.1007/978-3-642-14444-8_3
+  relationship: other
+  note: >-
+    Bolyai Society Mathematical Studies 21 (2010), 131–217. Definitions 6.1–6.2 and
+    Theorem 6.3 on page 55 of arXiv:1001.4674v2 give the large-rectangles property for a
+    malleable independent colouring realizing an approximately self-dual model.
+    For each stretch factor ρ > 1, ColouringLR T C assumes a common positive lower
+    bound for continuous black crossings. Given L > 0, every sufficiently large area A
+    admits m, n ≥ L with mn = A and a single orientation for the horizontal crossing
+    of a ρm by n rectangle and the vertical crossing of an m by ρn rectangle.
+    Sections 2 and 4 and Lemma 5.10 describe the site model and its realization.
+    ColouringCorrespondence T C separately assumes the local geometry of the cells.
+- title: "Proof of the Van den Berg–Kesten Conjecture"
+  authors: [David Reimer]
+  id: "10.1017/S0963548399004113"
+  type: paper
+  location: https://doi.org/10.1017/S0963548399004113
+  relationship: other
+  note: >-
+    Combinatorics, Probability and Computing 9 (2000), 27–32.
+    ReimerInequality T PeriodicTriangulation.halfParam assumes that for any two events
+    supported on a common finite set of sites, the probability of disjoint occurrence
+    is at most the product of their probabilities under independent fair site colours.
+- title: "Near-critical percolation in two dimensions"
+  authors: [Pierre Nolin]
+  id: "10.1214/EJP.v13-565"
+  type: paper
+  location: https://doi.org/10.1214/EJP.v13-565
+  relationship: other
+  note: >-
+    Electronic Journal of Probability 13 (2008), 1562–1623. Equation (2.3) on pages
+    10–11 of arXiv:0711.4948v1 states the cylinder-event inequality used in ReimerInequality
+    and credits Reimer in reference 41. The specialization here is to probability one half.
+related_formalizations:
+- id: https://github.com/google-deepmind/formal-papers/commit/da9b15ab8c9721efc19d9b9763e6ece65ddc7db7
+  relationship: builds-on
+  note: >-
+    PercolationRSW.Menger adapts the definitions and proof of Menger's theorem for
+    finite simple graphs from Hypergraph/Basic.lean and Menger/SimpleGraph.lean in
+    PaperLib/Combinatorics/GraphMinor/RobertsonSeymour. The PaperLib contributors'
+    work retains the Apache License 2.0. The library uses this result for a vertex cut.
+    The comparison gives the crossing and arm estimates of Theorem 1.1.
+prover:
+  name: Lean
+  version: v4.37.1
+dependencies:
+- name: mathlib
+  version: v4.37.1
+artifacts:
+  lean_root: .
+  lean_toolchain: lean-toolchain
+  lakefile: lakefile.toml
+  lake_manifest: lake-manifest.json
+  challenge_module: RegistryChallenge
+  solution_module: RegistrySolution
+  comparator_config: comparator.json
+  verification_script: scripts/check.sh
+  readme: README.md
+  reading_guide: WHAT_TO_READ.md
+  claim_map: CLAIM_MAP.tsv
+  axiom_probe: PrintAxioms.lean
+summary:
+  title: >-
+    Uniform crossings and arm bounds for critical site percolation on periodic planar
+    triangulations given the Bollobás–Riordan large-rectangles property, local cell
+    data and Reimer's inequality
+  abstract: >-
+    Given continuous crossing bounds and local cell data for an auxiliary colouring,
+    together with Reimer's inequality, Theorem 1.1 gives uniform vertex crossing bounds
+    and arm estimates for independent site percolation at probability one half. Fix a positive arm count and admissible separation
+    parameters. In the plane and every rotated half-plane, for sufficiently large
+    inner radius r and outer radius R ≥ 2r, a uniformly positive fraction of the
+    original arm probability remains with prescribed colours and separated landings.
+status:
+  scope: >-
+    The sole comparison covers both numbered items of Theorem 1.1 at probability one
+    half with strict outer endpoint order and common indexing of increasing landing intervals. It excludes infinite-volume orthogonality, the closed-sum tail, general finite-cutoff estimates and the separate local results on ordered colours, mixed colours, near returns and two-site gates. In PercolationRSW.BufferedResult, theorem_1_1_with_corridors takes
+    ColouringLR T C, ColouringCorrespondence T C and ReimerInequality T
+    PeriodicTriangulation.halfParam as hypotheses. Constructing a colouring C with
+    both properties for each T and proving Reimer's inequality lie outside the
+    formalization. The conclusion combines all five parts of Theorem_1_1_Statement T
+    with BufferedSeparation T and SeparateExtensions T. RegistryChallenge.lean
+    contains the definitions and one open proof. The counts cover the library and solution.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+  - method: agent
+    models: [Gemini, ChatGPT]
+    tool_setup: "Gemini and ChatGPT wrote the Lean files."
+review:
+  status: machine-checked
+  reviewers: []
+fidelity:
+  divergences: >-
+    The auxiliary black set is the union of fixed black cells and the cells of black
+    sites. ColouringCells requires two locally finite families of closed cells,
+    disjoint within each family. One constant bounds the distance from any point
+    of a site cell to its site and the diameter of each fixed cell. The uniform site-distance bound is assumed as a short specialization using the finite set of face orbits. Distinct sites
+    whose cells meet the same fixed cell must be adjacent. Lean proves the transfer
+    to vertex paths for sufficiently long crossings. The parameter ρ in ColouringLR
+    is a stretch factor. The ratios in the two crossing directions are ρm/n and ρn/m.
+    Ordinary arms may end at sites adjacent to the required regions. Their last
+    vertices have strictly increasing angles, with a cyclic shift of the colours
+    allowed in the plane and linear order in a half-plane. Each list of landing arcs
+    uses increasing angular intervals. In the plane each interval lies in [0, 2π]
+    and the gap condition includes the last and first arcs. In a half-plane the arcs
+    also keep their distance from both boundary rays. Every width and gap is at least the separation parameter for its list, including both boundary clearances.
+alignment:
+  namespace: PercolationRSW
+  statements:
+  - source: "Theorem 1.1 (1) and (2)"
+    lean: PercolationRSW.theorem_1_1_with_corridors
+    module: RegistryChallenge
+    status: proved
+    note: >-
+      At p = 1/2 assume ColouringLR T C, ColouringCorrespondence T C and Reimer's
+      inequality on finitely many sites. For every ρ > 0 and sufficiently large r,
+      a crossing of a ρr by r rectangle between its sides of length r has probability
+      between c(ρ) and 1 − c(1/ρ) for either colour, with 0 < c(ρ) ≤ 1/2.
+      For sufficiently large r ≤ R, the arm bounds concern suprema over centres
+      in the plane or on the boundary line of the rotated half-plane. At r = R
+      the value is one. The one-arm upper bound has a positive power of r/R.
+      The alternating four-arm upper bound has power strictly greater than one.
+      With B for black and W for white, the probabilities for BBWBW and WWBWB
+      lie between positive multiples of (r/R)². Half-plane upper bounds have power
+      one for BW and WB and power two for BWB and WBW, uniformly in the angle.
+      For j ≥ 1 arms, take R ≥ 2r and each separation parameter in (0, 1/(4j)).
+      For sufficiently large r, a positive fraction of the arm probability remains
+      with prescribed landings. Each such arm starts inside radius r and ends at
+      or beyond R. All its vertices at distance at most (1 + δ)r have angles in its
+      prescribed inner arc. All those at distance at least (1 − δ)R have angles in
+      its prescribed outer arc. The fraction and relative depth δ > 0 are uniform
+      over colour sequences of length j, centres, orientations and admissible arcs.
+      Halving r or doubling R separately gives comparable probabilities when r/2
+      is sufficiently large.
+      Splitting the annulus at any radius from 2r to R/2 gives a product of arm
+      probabilities comparable to the original probability. These comparisons
+      hold at each centre in both domains. For splitting, fixing both parameters at 1/(8j) and taking extrema over the finitely many words of length j yields uniform constants.
+acknowledgements: >-
+  Mathlib supplies Bernoulli measures, infinite product measures, simple graph
+  walks, complex arguments and results on compactness and connectedness.
