@@ -1,9 +1,9 @@
 # Bollobás–Riordan's (2010) Crossing Conjecture Holds Without Symmetry for Site Percolation on All Periodic Planar Triangulations
 
 **Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Version:** `v1` (2026-12-25)  
+**Version:** `v2` (2026-12-28)  
 **Permanent record:** https://mathpreprints.org/TWDHJ.LXRFG  
-**Preprint (Zenodo, v1):** https://doi.org/10.5281/zenodo.25639801  
+**Preprint (Zenodo, v2):** https://doi.org/10.5281/zenodo.25702097  
 **All versions (Zenodo):** https://doi.org/10.5281/zenodo.25639800
 
 ## Abstract
@@ -24,11 +24,13 @@ Blog and proof news: https://mathpreprints.org/u/davegoel/lean/repo/paper_period
 
 ## Contents
 
-- `paper/rsw_periodic_triangulations.pdf`: the paper (v1, 35 pages).
-- `paper/rsw_periodic_triangulations.tex`: its LaTeX source.
+- `paper/rsw_periodic_triangulations_v2.pdf`: the paper (v2, 35 pages).
+- `paper/rsw_periodic_triangulations_v2.tex`: its LaTeX source.
 - `lean/`: the Lean 4 formalization.
 - `LICENSE`, `NOTICE`, `third_party/LICENSE-APACHE`: rights and third-party attribution.
 - `SHA256SUMS`: checksums of the files.
+
+Earlier versions remain available at their tags.
 
 ## License
 
